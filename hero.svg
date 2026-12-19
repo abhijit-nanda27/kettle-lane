@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" width="560" height="440">
+<title>Afternoon chai at Kettle Lane</title>
+<defs>
+  <pattern id="tiles" width="56" height="48" patternUnits="userSpaceOnUse" patternTransform="matrix(1 0 -.4 .8 20 0)"><rect width="56" height="48" fill="#ffe6af"/><path fill="#d56843" d="M0 0h28v24H0zm28 24h28v24H28z"/></pattern>
+  <clipPath id="pot"><path d="M101 202Q110 146 207 149Q301 148 317 208L343 303Q344 329 220 329Q77 329 80 301Z"/></clipPath>
+  <clipPath id="mug"><path d="M307 275q7 100 74 100t74-100z"/></clipPath>
+</defs>
+<rect width="560" height="440" fill="#f6bf68"/>
+<circle cx="385" cy="154" r="131" fill="#ffebc1"/>
+<g fill="#ef9c56"><path d="M0 211q86-95 209-37t184 17q119-64 167-23v144H0Z"/></g>
+<path d="M0 281V162Q94 63 159 187Q192 111 273 190Q313 246 395 232T560 160V281Z" fill="#bf5934"/>
+<rect y="272" width="560" height="168" fill="url(#tiles)"/>
+<ellipse cx="224" cy="323" rx="174" ry="23" fill="#773824" opacity=".6"/>
+<path d="M117 202C21 13 347-33 294 212" fill="none" stroke="#22362c" stroke-width="23" stroke-linecap="round"/>
+<path d="M116 130C120 44 257 23 289 118" fill="none" stroke="#ae592b" stroke-width="29" stroke-linecap="round"/>
+<path d="M271 258Q338 266 373 163L419 162 386 180Q369 299 280 308" fill="#285c45"/>
+<g clip-path="url(#pot)"><rect x="60" y="134" width="300" height="205" fill="#194436"/>
+<ellipse cx="161" cy="213" rx="119" ry="136" fill="#307454"/>
+<path d="M104 268l15-57q7-25 27-32M103 283l-1 7" stroke="#84b272" fill="none" stroke-linecap="round" stroke-width="10"/>
+<path d="M66 306q127 22 287-3" stroke="#112d24" stroke-width="11" fill="none"/>
+</g>
+<path d="M122 171Q209 83 293 171Z" fill="#194436"/><ellipse cx="208" cy="133" rx="19" ry="14" fill="#24362a"/><path d="M125 169H292" stroke="#efbc65" stroke-width="6" stroke-linecap="round"/>
+<g fill="none" stroke="#fff9e3" stroke-width="8" stroke-linecap="round"><path d="M388 138q17-13 0-32t9-43"/><path d="M416 136q17-11 3-27t6-30"/></g>
+<ellipse cx="381" cy="377" rx="124" ry="27" fill="#783323"/>
+<ellipse cx="381" cy="365" rx="118" ry="25" fill="#fdf1cf"/>
+<ellipse cx="383" cy="361" rx="88" ry="17" fill="#efbd84"/>
+<path d="M444 294C513 269 506 350 431 346" stroke="#fff1d0" stroke-width="16" fill="none"/>
+<g clip-path="url(#mug)"><rect x="303" y="272" width="158" height="112" fill="#fff3d5"/>
+<path stroke="#c64522" stroke-width="16" d="M318 288l28 90m5-90 13 95m17-95v95m30-95-13 95m47-95-28 90"/></g>
+<ellipse cx="381" cy="275" rx="74" ry="19" fill="#fff4da"/><ellipse cx="381" cy="277" rx="66" ry="14" fill="#8c3b22"/><ellipse cx="378" cy="280" rx="61" ry="11" fill="#df853c"/>
+<g fill="#fff4da"><circle cx="338" cy="279" r="3"/><circle cx="348" cy="276" r="2.5"/><circle cx="345" cy="283" r="2"/><path d="M64 79l5 15 14 4-14 5-5 14-5-14-14-5 14-4zm422 86 5 16 15 5-15 5-5 16-5-16-16-5 16-5z"/></g>
+</svg>
