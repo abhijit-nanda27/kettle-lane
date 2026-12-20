@@ -4,6 +4,8 @@
 
 Workora Web Development project by Abhijit Nanda. The page uses the Workora starter kit and includes the original automated checks.
 
+![Kettle Lane café homepage with its opening status, a green kettle and a cup of chai](preview.jpg)
+
 ## Design decisions
 
 The hero changes from a stack to a two-column layout at 56rem. The navigation opens from a button below 48rem. A separate hours module compares minutes, treats the exact closing minute as closed and skips Tuesdays when looking for the next opening. Times follow the viewer’s local clock.
